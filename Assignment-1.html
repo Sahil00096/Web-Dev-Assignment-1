@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration Page</title>
+    <style>
+        table,
+        tr,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="home">College Event Registration</h1>
+        <hr>
+        <nav>
+            <a href="#home"><em>Home</em></a>
+            <br>
+            <a href="#about"><em>About Event</em></a>
+            <br>
+            <a href="#schedule"><em>Schedule</em></a>
+            <br>
+            <a href="#form"><em>Registration</em></a>
+        </nav>
+        <p><em>College events are campus activities that bring students together for <strong>learning, fun, and
+                    community building.</strong></em></p>
+
+    </header>
+
+    <main>
+        <h2 id="about"><u>About Event</u></h2>
+        <ul>
+            <li><strong>Dancing</strong></li>
+            <img src="https://i.pinimg.com/564x/7f/00/61/7f006116b03300de25f64e0ab2775b9c.jpg" alt="dance image"
+                width="200px">
+            <li><strong>Singing</strong></li>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCKbL40mw9G4VgqqyzO8SBxEyinufqmJKmKQSyrSI1pr0st03IJXiOzG4&s=10"
+                alt="Singing" width="300px">
+            <li><strong>Sports</strong></li>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjU2KrCSI62GawKbJzvKXMkEvziCjQMmj3kBCzZtt8Gp5DIPTqUNKed2g&s=10"
+                alt="Sports" width="300px">
+            <li><strong>Hackthon</strong></li>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlbVdkarqVIZfqN61lUHhFYf9nI75_ojOuD2U0PF0bIQ&s=10"
+                alt="Hackthon" width="400px">
+        </ul>
+
+        <h2 id="schedule"><u>Event Schedule</u></h2>
+        <table style="border: 2px solid black;">
+            <tr>
+                <th>Event Name</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Venue</th>
+            </tr>
+            <tr>
+                <td>Dancing</td>
+                <td>17-09-2026</td>
+                <td>10:00 A.M.</td>
+                <td>Auditorium</td>
+            </tr>
+            <tr>
+                <td>Singing</td>
+                <td>17-09-2026</td>
+                <td>1:00 P.M.</td>
+                <td>Auditorium</td>
+            </tr>
+            <tr>
+                <td>Sports</td>
+                <td>18-09-2026</td>
+                <td>10:00 A.M.</td>
+                <td>PlayGround</td>
+            </tr>
+            <tr>
+                <td>Hackthon</td>
+                <td>18-09-2026</td>
+                <td>1:00 P.M.</td>
+                <td>Labs</td>
+            </tr>
+        </table>
+
+
+
+    </main>
+
+
+
+    <footer>
+        <h2 id="form"><u>Registration Form</u></h2>
+        <form action="">
+            <fieldset>
+                <legend>Registration</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your Name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your Email" required>
+                <br><br>
+
+                <label for="number">Phone Number:</label>
+                <input type="number" id="number" placeholder="Enter your Phone Number" min="1" required>
+                <br><br>
+
+                <label for="Male">Gender:</label>
+                <input type="radio" id="Male" name="Gender" required>
+                <label for="Male">Male:</label>
+                <input type="radio" id="Female" name="Gender" required>
+                <label for="Female">Female:</label>
+                <br><br>
+
+                <label for="Course">Course/Department:</label>
+                <input type="text" id="Course" placeholder="Enter your Course" required>
+                <br><br>
+
+                <label for="">Choose Event:</label>
+                <input type="checkbox" id="Dancing" required>
+                <label for="Dancing">Dancing</label>
+                <input type="checkbox" id="Singing" required>
+                <label for="Singing">Singing</label>
+                <input type="checkbox" id="Sports" required>
+                <label for="Sports">Sports</label>
+                <input type="checkbox" id="Hackathon" required>
+                <label for="Hackathon">Hackathon</label>
+                <br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea name="" id="message" rows="10" cols="90" placeholder="Enter your Message..."></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </fieldset>
+        </form>
+
+    </footer>
+
+
+</body>
+
+</html>
